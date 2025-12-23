@@ -31,6 +31,15 @@ export default function Dashboard() {
                   <p style={styles.mutedText}>11:42 AM</p>
                 </div>
                 <span style={styles.criticalBadge}>CRITICAL</span>
+
+                <div style={styles.weaponItem}>
+                  <div>
+                    <strong>Knife Detected</strong>
+                    <p style={styles.mutedText}>Camera 02 – Parking Area</p>
+                    <p style={styles.mutedText}>11:38 AM</p>
+                  </div>
+                  <span style={styles.highBadge}>HIGH</span>
+                </div>
               </div>
             </div>
           </div>
@@ -83,7 +92,10 @@ const styles = {
     minHeight: "160px",
     padding: "16px",
     color: "#9ca3af",
+    maxHeight: "300px",
+    overflowY: "auto",
   },
+
   feedCard: {
     background: "#020617",
     border: "1px solid #1f2933",
@@ -137,26 +149,32 @@ const styles = {
     position: "relative",
   },
   weaponItem: {
-  display: "flex",
-  justifyContent: "space-between",
-  alignItems: "flex-start",
-  padding: "10px",
-  border: "1px solid #1f2933",
-  borderRadius: "6px",
-  marginBottom: "10px",
-},
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "flex-start",
+    padding: "10px",
+    border: "1px solid #1f2933",
+    borderRadius: "6px",
+    marginBottom: "10px",
+  },
 
-criticalBadge: {
-  background: "#dc2626",
-  color: "#fff",
-  fontSize: "12px",
-  padding: "4px 8px",
-  borderRadius: "4px",
-},
+  criticalBadge: {
+    background: "#dc2626",
+    color: "#fff",
+    fontSize: "12px",
+    padding: "4px 8px",
+    borderRadius: "4px",
+  },
 
-mutedText: {
-  fontSize: "12px",
-  color: "#9ca3af",
-},
-
+  mutedText: {
+    fontSize: "12px",
+    color: "#9ca3af",
+  },
+  highBadge: {
+    background: "#f59e0b",
+    color: "#000",
+    fontSize: "12px",
+    padding: "4px 8px",
+    borderRadius: "4px",
+  },
 };
