@@ -25,7 +25,9 @@ export default function Dashboard() {
           </div>
 
           <div style={styles.right}>
-            <div style={styles.card}>Live Feed</div>
+            <div style={styles.feedCard}>
+              <div style={styles.feedScreen}></div>
+            </div>
           </div>
         </div>
       </div>
@@ -61,4 +63,17 @@ const styles = {
     padding: "16px",
     color: "#9ca3af",
   },
+  feedCard: {
+  background: "#020617",
+  border: "1px solid #1f2933",
+  borderRadius: "8px",
+  padding: "12px",
+},
+
+feedScreen: {
+  background: "#000",
+  height: "360px",
+  borderRadius: "6px",
+},
+
 };
