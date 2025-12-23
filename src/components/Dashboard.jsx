@@ -31,7 +31,11 @@ export default function Dashboard() {
                 <span style={styles.liveBadge}>LIVE</span>
               </div>
 
-              <div style={styles.feedScreen}></div>
+              <div style={styles.feedScreen}>
+                <div style={styles.detectionBox}>
+                  <span style={styles.detectionLabel}>Weapon Detected</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -81,19 +85,43 @@ const styles = {
     borderRadius: "6px",
   },
   feedHeader: {
-  display: "flex",
-  justifyContent: "space-between",
-  alignItems: "center",
-  marginBottom: "8px",
-  fontSize: "14px",
+    display: "flex",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: "8px",
+    fontSize: "14px",
+  },
+
+  liveBadge: {
+    background: "#dc2626",
+    color: "#fff",
+    padding: "2px 8px",
+    borderRadius: "4px",
+    fontSize: "12px",
+  },
+  detectionBox: {
+  position: "absolute",
+  top: "80px",
+  left: "120px",
+  width: "160px",
+  height: "120px",
+  border: "2px solid #ef4444",
 },
 
-liveBadge: {
-  background: "#dc2626",
+detectionLabel: {
+  position: "absolute",
+  top: "-22px",
+  left: "0",
+  background: "#ef4444",
   color: "#fff",
-  padding: "2px 8px",
-  borderRadius: "4px",
+  padding: "2px 6px",
   fontSize: "12px",
+},
+feedScreen: {
+  background: "#000",
+  height: "360px",
+  borderRadius: "6px",
+  position: "relative",
 },
 
 };
