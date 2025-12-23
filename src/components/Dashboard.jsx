@@ -63,6 +63,7 @@ const styles = {
   },
   right: {
     display: "flex",
+    minWidth: "420px",
   },
   card: {
     background: "#111827",
@@ -101,10 +102,10 @@ const styles = {
   },
   detectionBox: {
   position: "absolute",
-  top: "80px",
-  left: "120px",
-  width: "160px",
-  height: "120px",
+  top: "100px",
+  left: "140px",
+  width: "80px",
+  height: "140px",
   border: "2px solid #ef4444",
 },
 
@@ -119,7 +120,8 @@ detectionLabel: {
 },
 feedScreen: {
   background: "#000",
-  height: "360px",
+  height: "280px",
+  width: "550px",
   borderRadius: "6px",
   position: "relative",
 },
