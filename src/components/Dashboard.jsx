@@ -26,6 +26,11 @@ export default function Dashboard() {
 
           <div style={styles.right}>
             <div style={styles.feedCard}>
+              <div style={styles.feedHeader}>
+                <span>Camera 03 – Main Entrance</span>
+                <span style={styles.liveBadge}>LIVE</span>
+              </div>
+
               <div style={styles.feedScreen}></div>
             </div>
           </div>
@@ -64,16 +69,31 @@ const styles = {
     color: "#9ca3af",
   },
   feedCard: {
-  background: "#020617",
-  border: "1px solid #1f2933",
-  borderRadius: "8px",
-  padding: "12px",
+    background: "#020617",
+    border: "1px solid #1f2933",
+    borderRadius: "8px",
+    padding: "12px",
+  },
+
+  feedScreen: {
+    background: "#000",
+    height: "360px",
+    borderRadius: "6px",
+  },
+  feedHeader: {
+  display: "flex",
+  justifyContent: "space-between",
+  alignItems: "center",
+  marginBottom: "8px",
+  fontSize: "14px",
 },
 
-feedScreen: {
-  background: "#000",
-  height: "360px",
-  borderRadius: "6px",
+liveBadge: {
+  background: "#dc2626",
+  color: "#fff",
+  padding: "2px 8px",
+  borderRadius: "4px",
+  fontSize: "12px",
 },
 
 };
