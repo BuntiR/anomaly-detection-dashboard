@@ -7,7 +7,7 @@ export default function Dashboard() {
 
       <div style={styles.wrapper}>
         <div style={styles.header}>
-          <h2>Anomaly Detection Dashboard</h2>
+          <h2>Anomaly Detection </h2>
           <p style={{ color: "#9ca3af" }}>
             Live monitoring and threat analysis
           </p>
@@ -21,7 +21,18 @@ export default function Dashboard() {
               <p>Status: Online</p>
             </div>
 
-            <div style={styles.card}>Weapons</div>
+            <div style={styles.card}>
+              <h4 style={{ marginBottom: "12px" }}>Weapons Detected</h4>
+
+              <div style={styles.weaponItem}>
+                <div>
+                  <strong>Firearm Detected</strong>
+                  <p style={styles.mutedText}>Camera 03 – Main Entrance</p>
+                  <p style={styles.mutedText}>11:42 AM</p>
+                </div>
+                <span style={styles.criticalBadge}>CRITICAL</span>
+              </div>
+            </div>
           </div>
 
           <div style={styles.right}>
@@ -101,29 +112,51 @@ const styles = {
     fontSize: "12px",
   },
   detectionBox: {
-  position: "absolute",
-  top: "100px",
-  left: "140px",
-  width: "80px",
-  height: "140px",
-  border: "2px solid #ef4444",
+    position: "absolute",
+    top: "100px",
+    left: "140px",
+    width: "80px",
+    height: "140px",
+    border: "2px solid #ef4444",
+  },
+
+  detectionLabel: {
+    position: "absolute",
+    top: "-22px",
+    left: "0",
+    background: "#ef4444",
+    color: "#fff",
+    padding: "2px 6px",
+    fontSize: "12px",
+  },
+  feedScreen: {
+    background: "#000",
+    height: "280px",
+    width: "550px",
+    borderRadius: "6px",
+    position: "relative",
+  },
+  weaponItem: {
+  display: "flex",
+  justifyContent: "space-between",
+  alignItems: "flex-start",
+  padding: "10px",
+  border: "1px solid #1f2933",
+  borderRadius: "6px",
+  marginBottom: "10px",
 },
 
-detectionLabel: {
-  position: "absolute",
-  top: "-22px",
-  left: "0",
-  background: "#ef4444",
+criticalBadge: {
+  background: "#dc2626",
   color: "#fff",
-  padding: "2px 6px",
   fontSize: "12px",
+  padding: "4px 8px",
+  borderRadius: "4px",
 },
-feedScreen: {
-  background: "#000",
-  height: "280px",
-  width: "550px",
-  borderRadius: "6px",
-  position: "relative",
+
+mutedText: {
+  fontSize: "12px",
+  color: "#9ca3af",
 },
 
 };
