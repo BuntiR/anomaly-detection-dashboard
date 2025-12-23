@@ -1,0 +1,64 @@
+import Navbar from "./Navbar";
+
+export default function Dashboard() {
+  return (
+    <>
+      <Navbar />
+
+      <div style={styles.wrapper}>
+        <div style={styles.header}>
+          <h2>Anomaly Detection Dashboard</h2>
+          <p style={{ color: "#9ca3af" }}>
+            Live monitoring and threat analysis
+          </p>
+        </div>
+
+        <div style={styles.grid}>
+          <div style={styles.left}>
+            <div style={styles.card}>
+              <h4>System Overview</h4>
+              <p>Active Cameras: 6</p>
+              <p>Status: Online</p>
+            </div>
+
+            <div style={styles.card}>Weapons</div>
+          </div>
+
+          <div style={styles.right}>
+            <div style={styles.card}>Live Feed</div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
+const styles = {
+  wrapper: {
+    padding: "16px",
+  },
+  header: {
+    marginBottom: "20px",
+  },
+  grid: {
+    display: "grid",
+    gridTemplateColumns: "1fr 2fr",
+    gap: "16px",
+  },
+  left: {
+    display: "flex",
+    flexDirection: "column",
+    gap: "16px",
+  },
+  right: {
+    display: "flex",
+  },
+  card: {
+    background: "#111827",
+    border: "1px solid #1f2933",
+    borderRadius: "8px",
+    minHeight: "160px",
+    padding: "16px",
+    color: "#9ca3af",
+  },
+};
