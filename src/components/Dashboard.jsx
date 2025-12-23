@@ -22,7 +22,7 @@ export default function Dashboard() {
             </div>
 
             <div style={styles.card}>
-              <h4 style={{ marginBottom: "12px" }}>Weapons Detected</h4>
+              <h4 style={{ marginBottom: "16px" }}>Weapons Detected</h4>
 
               <div style={styles.weaponItem}>
                 <div>
@@ -45,6 +45,7 @@ export default function Dashboard() {
           </div>
 
           <div style={styles.right}>
+            
             <div style={styles.feedCard}>
               <div style={styles.feedHeader}>
                 <span>Camera 03 – Main Entrance</span>
@@ -55,6 +56,18 @@ export default function Dashboard() {
                 <div style={styles.detectionBox}>
                   <span style={styles.detectionLabel}>Weapon Detected</span>
                 </div>
+              </div>
+            </div>
+
+            
+            <div style={styles.actionsCard}>
+              <h4 style={{ marginBottom: "12px" }}>Quick Actions</h4>
+
+              <div style={styles.actionsGrid}>
+                <button style={styles.flagBtn}>Flag Incident</button>
+                <button style={styles.alertBtn}>Alert Security</button>
+                <button style={styles.reportBtn}>Send Report</button>
+                <button style={styles.contactBtn}>Contact Team</button>
               </div>
             </div>
           </div>
@@ -83,6 +96,7 @@ const styles = {
   },
   right: {
     display: "flex",
+    flexDirection: "column",
     minWidth: "420px",
   },
   card: {
@@ -177,4 +191,54 @@ const styles = {
     padding: "4px 8px",
     borderRadius: "4px",
   },
+  actionsCard: {
+  background: "#111827",
+  border: "1px solid #1f2933",
+  borderRadius: "8px",
+  padding: "16px",
+  marginTop: "16px",
+},
+
+actionsGrid: {
+  display: "grid",
+  gridTemplateColumns: "1fr 1fr",
+  gap: "10px",
+},
+
+flagBtn: {
+  background: "#7f1d1d",
+  color: "#fff",
+  border: "none",
+  padding: "10px",
+  borderRadius: "6px",
+  cursor: "pointer",
+},
+
+alertBtn: {
+  background: "#9a3412",
+  color: "#fff",
+  border: "none",
+  padding: "10px",
+  borderRadius: "6px",
+  cursor: "pointer",
+},
+
+reportBtn: {
+  background: "#1e3a8a",
+  color: "#fff",
+  border: "none",
+  padding: "10px",
+  borderRadius: "6px",
+  cursor: "pointer",
+},
+
+contactBtn: {
+  background: "#4c1d95",
+  color: "#fff",
+  border: "none",
+  padding: "10px",
+  borderRadius: "6px",
+  cursor: "pointer",
+},
+
 };
