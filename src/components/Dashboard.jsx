@@ -32,14 +32,14 @@ export default function Dashboard() {
                 </div>
                 <span style={styles.criticalBadge}>CRITICAL</span>
 
-                <div style={styles.weaponItem}>
+                
                   <div>
                     <strong>Knife Detected</strong>
-                    <p style={styles.mutedText}>Camera 02 – Parking Area</p>
+                    <p style={styles.mutedText}>Camera 03 – Parking Area</p>
                     <p style={styles.mutedText}>11:38 AM</p>
                   </div>
                   <span style={styles.highBadge}>HIGH</span>
-                </div>
+                
               </div>
             </div>
           </div>
@@ -84,7 +84,7 @@ const styles = {
   },
   grid: {
     display: "grid",
-    gridTemplateColumns: "1.6fr 2fr",
+    gridTemplateColumns: "minmax(0, 1.2fr) minmax(0, 2fr)",
     gap: "16px",
     alignItems: "stretch",
   },
@@ -99,7 +99,7 @@ const styles = {
   right: {
     display: "flex",
     flexDirection: "column",
-    minWidth: "420px",
+    minWidth: 0,
   },
   card: {
     background: "#111827",
@@ -117,13 +117,18 @@ const styles = {
     border: "1px solid #1f2933",
     borderRadius: "8px",
     padding: "12px",
+    width: "100%",
+    overflow:"hidden",
   },
 
   feedScreen: {
-    background: "#000",
-    height: "360px",
-    borderRadius: "6px",
-  },
+  background: "#000",
+  width: "100%",
+  aspectRatio: "16 / 9",     
+  borderRadius: "6px",
+  position: "relative",
+  overflow: "hidden",
+},
   feedHeader: {
     display: "flex",
     justifyContent: "space-between",
