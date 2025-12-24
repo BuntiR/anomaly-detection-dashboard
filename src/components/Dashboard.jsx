@@ -45,7 +45,6 @@ export default function Dashboard() {
           </div>
 
           <div style={styles.right}>
-            
             <div style={styles.feedCard}>
               <div style={styles.feedHeader}>
                 <span>Camera 03 – Main Entrance</span>
@@ -59,7 +58,6 @@ export default function Dashboard() {
               </div>
             </div>
 
-            
             <div style={styles.actionsCard}>
               <h4 style={{ marginBottom: "12px" }}>Quick Actions</h4>
 
@@ -86,13 +84,17 @@ const styles = {
   },
   grid: {
     display: "grid",
-    gridTemplateColumns: "1fr 2fr",
+    gridTemplateColumns: "1.6fr 2fr",
     gap: "16px",
+    alignItems: "stretch",
   },
+
   left: {
     display: "flex",
     flexDirection: "column",
     gap: "16px",
+    height: "100%",
+    width: "100%",
   },
   right: {
     display: "flex",
@@ -192,53 +194,52 @@ const styles = {
     borderRadius: "4px",
   },
   actionsCard: {
-  background: "#111827",
-  border: "1px solid #1f2933",
-  borderRadius: "8px",
-  padding: "16px",
-  marginTop: "16px",
-},
+    background: "#111827",
+    border: "1px solid #1f2933",
+    borderRadius: "8px",
+    padding: "16px",
+    marginTop: "16px",
+  },
 
-actionsGrid: {
-  display: "grid",
-  gridTemplateColumns: "1fr 1fr",
-  gap: "10px",
-},
+  actionsGrid: {
+    display: "grid",
+    gridTemplateColumns: "1fr 1fr",
+    gap: "10px",
+  },
 
-flagBtn: {
-  background: "#7f1d1d",
-  color: "#fff",
-  border: "none",
-  padding: "10px",
-  borderRadius: "6px",
-  cursor: "pointer",
-},
+  flagBtn: {
+    background: "#7f1d1d",
+    color: "#fff",
+    border: "none",
+    padding: "10px",
+    borderRadius: "6px",
+    cursor: "pointer",
+  },
 
-alertBtn: {
-  background: "#9a3412",
-  color: "#fff",
-  border: "none",
-  padding: "10px",
-  borderRadius: "6px",
-  cursor: "pointer",
-},
+  alertBtn: {
+    background: "#9a3412",
+    color: "#fff",
+    border: "none",
+    padding: "10px",
+    borderRadius: "6px",
+    cursor: "pointer",
+  },
 
-reportBtn: {
-  background: "#1e3a8a",
-  color: "#fff",
-  border: "none",
-  padding: "10px",
-  borderRadius: "6px",
-  cursor: "pointer",
-},
+  reportBtn: {
+    background: "#1e3a8a",
+    color: "#fff",
+    border: "none",
+    padding: "10px",
+    borderRadius: "6px",
+    cursor: "pointer",
+  },
 
-contactBtn: {
-  background: "#4c1d95",
-  color: "#fff",
-  border: "none",
-  padding: "10px",
-  borderRadius: "6px",
-  cursor: "pointer",
-},
-
+  contactBtn: {
+    background: "#4c1d95",
+    color: "#fff",
+    border: "none",
+    padding: "10px",
+    borderRadius: "6px",
+    cursor: "pointer",
+  },
 };
