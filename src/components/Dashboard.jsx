@@ -21,7 +21,7 @@ export default function Dashboard() {
               <p>Status: Online</p>
             </div>
 
-            <div style={styles.card}>
+            <div style={{ ...styles.card,flex: 1}}>
               <h4 style={{ marginBottom: "16px" }}>Weapons Detected</h4>
 
               <div style={styles.weaponItem}>
@@ -160,7 +160,7 @@ const styles = {
   feedScreen: {
     background: "#000",
     height: "280px",
-    width: "550px",
+    width: "750px",
     borderRadius: "6px",
     position: "relative",
   },
